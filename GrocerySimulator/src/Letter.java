@@ -13,7 +13,7 @@ import java.util.Random;
                     "Man, your security gave me wedgie after I said his mustache sucks\nYou will hear from my lawyers soon", "YO FRIDGES TOO COLD MAN! HAD ME SHIVERN.\n UR LIGHTS TOO BRIGHT AND UR HEATER TOO HOT.\n MAN ALSO UR SECURITY GAVE ME A FAT WEDGIE.", "Your store is nasty, too much garbage on the floor.\nI saw the janitor picking his butt and then touching some apples.\new."};
             private static final String[][] WORKER_DIALOGUE = { // job applications
                     {
-                            "I have extensive knowledge behind managing money for billion dollar companies.\nPrevious work experience: McDonald's Cashier", /*cashier*/ "I am a young student, and I get good grades.\nReport Card: \nMath:51%\nEnglish:25%\nScience:2%\nHistory:-98%"
+                            "I have extensive knowledge behind managing money for billion dollar companies.\nPrevious work experience: McDonald's Cashier", /*cashier*/ "I am a young student, and I get good grades.\nReport Card: \nMath:51%\nEnglish:25%\nScience:2%\nHistory:-98%\nComputer Science: 1000000%"
                     },
 
             { "I really need a job I need some cash.\nI work hard and I don't complain.", /*restocker*/ "I have extensive knowledge behind managing inventory for billion dollar companies.\nCriminal record: Shoplifting from Walmart"},
