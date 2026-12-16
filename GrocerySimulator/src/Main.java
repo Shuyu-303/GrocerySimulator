@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class Main {
     //Below is the dialogue for several cutscenes within the game. Delete them if you don't care about cutscenes.
     public static final String[] dialogue1 = {
-            "-- In an ICS3U 'Blueprint of an Object' unit at Earl of March Secondary School... --",
+            "-- In an ICS3U 'Blueprint of an Object' at Earl of March Secondary School... --",
             "Mr. Lauder just announced THE Project: A GROCERY SIMULATOR.",
             "You: how am I supposed to code an entire supermarket when I barely understand outputting stuff...?",
             "*You stares blankly at IntelliJ for 45 minutes without typing a single semicolon*",
@@ -212,7 +212,7 @@ public class Main {
                 continue;
             }
 
-            if (input.equalsIgnoreCase("TH4NKSGIVING")) {
+            if (input.equalsIgnoreCase("Christmas")) {
                 clearScreen();
                 store.setBankAccount(store.getBankAccount() + 1000000);
                 store.setMailbox(new Letter(store, new Employee("Mysterious man", Employee.CASHIER, 10)));
